@@ -29,15 +29,15 @@
       19 repos &#183; 7.4 MB of code
     </text>
 
-      <rect x="56.0" y="66" width="406.3" height="26" rx="4" fill="#F0A87B"><title>Rust — 46.7%</title></rect>
-      <rect x="465.3" y="66" width="337.6" height="26" rx="4" fill="#4F8DF7"><title>Python — 38.8%</title></rect>
-      <rect x="805.9" y="66" width="49.7" height="26" rx="4" fill="#E4C76C"><title>JavaScript — 5.7%</title></rect>
-      <rect x="858.6" y="66" width="22.9" height="26" rx="4" fill="#6EE7B7"><title>Shell — 2.6%</title></rect>
-      <rect x="884.4" y="66" width="15.5" height="26" rx="4" fill="#C97B5A"><title>HTML — 1.8%</title></rect>
-      <rect x="903.0" y="66" width="15.2" height="26" rx="4" fill="#6C8EBF"><title>PowerShell — 1.7%</title></rect>
+      <rect x="56.0" y="66" width="405.7" height="26" rx="4" fill="#F0A87B"><title>Rust — 46.6%</title></rect>
+      <rect x="464.7" y="66" width="338.4" height="26" rx="4" fill="#4F8DF7"><title>Python — 38.9%</title></rect>
+      <rect x="806.2" y="66" width="49.6" height="26" rx="4" fill="#E4C76C"><title>JavaScript — 5.7%</title></rect>
+      <rect x="858.7" y="66" width="22.8" height="26" rx="4" fill="#6EE7B7"><title>Shell — 2.6%</title></rect>
+      <rect x="884.6" y="66" width="15.5" height="26" rx="4" fill="#C97B5A"><title>HTML — 1.8%</title></rect>
+      <rect x="903.1" y="66" width="15.2" height="26" rx="4" fill="#6C8EBF"><title>PowerShell — 1.7%</title></rect>
       <rect x="921.2" y="66" width="22.8" height="26" rx="4" fill="#8B949E"><title>Other — 2.6%</title></rect>
-      <circle cx="61.0" cy="132.0" r="5" fill="#F0A87B"/><text x="75.0" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">Rust</text><text x="252.0" y="136" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">46.7%</text>
-      <circle cx="283.0" cy="132.0" r="5" fill="#4F8DF7"/><text x="297.0" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">Python</text><text x="474.0" y="136" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">38.8%</text>
+      <circle cx="61.0" cy="132.0" r="5" fill="#F0A87B"/><text x="75.0" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">Rust</text><text x="252.0" y="136" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">46.6%</text>
+      <circle cx="283.0" cy="132.0" r="5" fill="#4F8DF7"/><text x="297.0" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">Python</text><text x="474.0" y="136" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">38.9%</text>
       <circle cx="505.0" cy="132.0" r="5" fill="#E4C76C"/><text x="519.0" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">JavaScript</text><text x="696.0" y="136" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">5.7%</text>
       <circle cx="727.0" cy="132.0" r="5" fill="#6EE7B7"/><text x="741.0" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">Shell</text><text x="918.0" y="136" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">2.6%</text>
       <circle cx="61.0" cy="166.0" r="5" fill="#C97B5A"/><text x="75.0" y="170" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C3D2E4">HTML</text><text x="252.0" y="170" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#7C8CA1">1.8%</text>
