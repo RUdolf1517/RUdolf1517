@@ -27,6 +27,7 @@ milliseconds and explain themselves when they fail.
 | **[tafas](https://github.com/RUdolf1517/tafas)** | Takes a page URL and writes one playable file — YouTube, TikTok, X, Vimeo, Reddit, SoundCloud and Twitch. When a site hands out picture and sound as separate streams, it joins them itself: sample tables copied, container index rebuilt, nothing re-encoded. No ffmpeg, no yt-dlp, no Python, one static binary. | `Rust` `clap` `reqwest` |
 | **[KremleXYZ-Detect](https://github.com/RUdolf1517/KremleXYZ-Detect)** | A captcha that keeps Yandex Browser traffic out, asking ЕГЭ questions instead. Drop-in package for Flask, Django and FastAPI, plus a React widget. | `Python` `TypeScript` `React` |
 | **[mivta](https://github.com/RUdolf1517/mivta)** | Telegram translator that rewrites your own outgoing message in place — inline mode and Secretary mode, no userbot, no `via @bot` label, no message text stored. In groups it reposts the translation under the author's name and deletes the draft. | `Python` `aiogram` `Bot API` |
+| **[netsor](https://github.com/RUdolf1517/netsor)** | Self-hosted archive for Telegram Business: recovers deleted attachments, keeps incoming edits, and exports two-sided dialogs as Markdown, JSON or HTML on request. Records live as encrypted Shachofen V2 chess games and arrive in a private archive group as PGN. One install command for Docker or a systemd VPS. | `Python` `Rust` `Docker` |
 
 <sub>Also: **[pi-clock](https://github.com/RUdolf1517/pi-clock)** — a terminal clock that shows the time as fractions of π.</sub>
 

@@ -39,6 +39,7 @@ REPOS=(
   "KOMP|Offline RU/EN voice assistant with wake phrase «комп» — Rust daemon and Tauri app|rust,voice-assistant,tauri,vosk,offline"
   "shachofen|Fork of chessencryption: any file becomes legal chess moves in a PGN and decodes back byte-for-byte — encrypted v2 draft, Rust/Python/Node SDKs|rust,chess,encryption,pgn,cli"
   "beer-rs|Fork of ewasion137/beer: terminal beer simulator in Rust with fluid physics, foam and window tracking|rust,terminal,tui,simulation,beer"
+  "netsor|Self-hosted Telegram Business archive: recover deleted attachments, review edits, export dialogs — stored as encrypted Shachofen PGN games|telegram,archive,telegram-business,python,rust,self-hosted"
 )
 
 echo "Profile"
