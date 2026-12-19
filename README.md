@@ -26,8 +26,16 @@ milliseconds and explain themselves when they fail.
 | **[tzim](https://github.com/RUdolf1517/tzim)** | Lossless optimizer for PNG, JPEG, TIFF, gzip, ZIP, ICO/CUR and zlib. A candidate replaces a file only if an independent decoder verifies it against a written per-format contract and it is strictly smaller — otherwise the original stays byte-for-byte, with the reason. One static binary, no C, no config, no telemetry. | `Rust` `flate2` `zopfli` `png` |
 | **[tafas](https://github.com/RUdolf1517/tafas)** | Takes a page URL and writes one playable file — YouTube, TikTok and X. When a site hands out picture and sound as separate streams, it joins them itself: sample tables copied, container index rebuilt, nothing re-encoded. No ffmpeg, no yt-dlp, no Python, one static binary. | `Rust` `clap` `reqwest` |
 | **[KremleXYZ-Detect](https://github.com/RUdolf1517/KremleXYZ-Detect)** | A captcha that keeps Yandex Browser traffic out, asking ЕГЭ questions instead. Drop-in package for Flask, Django and FastAPI, plus a React widget. | `Python` `TypeScript` `React` |
+| **[mivta](https://github.com/RUdolf1517/mivta)** | Telegram translator that rewrites your own outgoing message in place — inline mode and Secretary mode, no userbot, no `via @bot` label, no message text stored. In groups it reposts the translation under the author's name and deletes the draft. | `Python` `aiogram` `Bot API` |
 
 <sub>Also: **[pi-clock](https://github.com/RUdolf1517/pi-clock)** — a terminal clock that shows the time as fractions of π.</sub>
+
+## Forks I keep alive
+
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| **[shachofen](https://github.com/RUdolf1517/shachofen)** | Fork of [chessencryption](https://github.com/WintrCat/chessencryption): any file becomes a sequence of legal chess moves in a PGN and decodes back byte-for-byte. Adds an encrypted v2 draft and Rust, Python and Node SDKs. | `Rust` |
+| **[beer-rs](https://github.com/RUdolf1517/beer-rs)** | Rust port of [ewasion137/beer](https://github.com/ewasion137/beer): a pint in the terminal with fluid physics, foam and bubbles — drink, refill, shake. One-line installers for Linux and Windows, Homebrew on macOS. | `Rust` |
 
 
 ## Stack

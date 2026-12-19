@@ -37,6 +37,8 @@ REPOS=(
   "Morid|GUI for command-line media downloaders, rewritten in Rust — pre-alpha|gui,rust,slint,downloader,media"
   "MOBSORT|Interactive console implementation of staged integer array sorting, with visualization and sound|rust,cli,sorting,algorithm,visualization"
   "KOMP|Offline RU/EN voice assistant with wake phrase «комп» — Rust daemon and Tauri app|rust,voice-assistant,tauri,vosk,offline"
+  "shachofen|Fork of chessencryption: any file becomes legal chess moves in a PGN and decodes back byte-for-byte — encrypted v2 draft, Rust/Python/Node SDKs|rust,chess,encryption,pgn,cli"
+  "beer-rs|Fork of ewasion137/beer: terminal beer simulator in Rust with fluid physics, foam and window tracking|rust,terminal,tui,simulation,beer"
 )
 
 echo "Profile"
@@ -61,9 +63,9 @@ done
 
 echo
 echo "Pinned repositories — set by hand at https://github.com/$LOGIN (Customize pins)"
-echo "  tummler, tzim, tafas, KremleXYZ-Detect, mivta"
-echo "  The README table shows exactly these five, so pin exactly these five;"
-echo "  pi-clock comes off — it is the only pinned repository the table never mentions."
+echo "  tummler, tzim, tafas, KremleXYZ-Detect, mivta, shachofen"
+echo "  Six is the maximum. beer-rs is the first alternate; pi-clock comes off"
+echo "  because the README only mentions it in passing."
 
 if (( ! DRY_RUN )); then
   echo
